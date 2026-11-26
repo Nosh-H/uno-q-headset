@@ -15,6 +15,16 @@ async function api(path, options = {}) {
 function renderStatus(data) {
   const statusEl = document.getElementById("status");
   const badgeEl = document.getElementById("connectionState");
+  const leftArmSwitch = document.querySelector("[data-action='state'][data-side='0']");
+  const rightArmSwitch = document.querySelector("[data-action='state'][data-side='1']");
+
+  if (leftArmSwitch && typeof data.left_arm_state === "boolean") {
+    leftArmSwitch.checked = data.left_arm_state;
+  }
+
+  if (rightArmSwitch && typeof data.right_arm_state === "boolean") {
+    rightArmSwitch.checked = data.right_arm_state;
+  }
 
   if (statusEl) {
     statusEl.textContent = JSON.stringify(data, null, 2);
