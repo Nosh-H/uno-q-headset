@@ -62,7 +62,7 @@ The supporting C++ files reinforce that split:
 
 This way, the firmware can keep safety-sensitive behavior local to the microcontroller and avoid relying on web requests for timing.
 
-Motor control is still in progress, but the architecture already has the intended structure: main.cpp computes desired setpoints from the current arm state, and the lower-level DCMotor.hpp consumes those setpoints once it is fully wired up.
+Motor control is functional: main.cpp computes desired setpoints from the current arm state, and the lower-level DCMotor.hpp consumes those setpoints once it is fully wired up. Current sensing is not implemented yet.
 
 ## Working On The Codebase
 
@@ -78,6 +78,13 @@ Motor control is still in progress, but the architecture already has the intende
 - This is still a prototype, so some bridge calls and hardware behaviors may be placeholders or incomplete.
 - If a Python command does not line up with a firmware RPC, update both sides together instead of assuming one side is correct.
 - The root README is intentionally focused on orientation. The deeper implementation details belong in code comments and the assistant instructions.
+
+## Setup
+This requires an Arduino Uno Q and the other hardware, including DRV8874 motor drivers, DC motors, pushbuttons, thermometers, and a power supply. To deploy the code for the first time, a simple way to do this is download Arduino App Lab, follow App Lab's setup instructions, clone this repository, open App Lab and create a new app, and copy the files inside uno-q-headset-app into the new app. Hit the run button. Be patient, it will take time to boot up the program on the board.
+
+Once you have the app running, if it is plugged into your computer, go to localhost:8000 to view the web application. If it is not plugged, in make sure that the Uno Q *and* your computer are on the same network, then go to My-Arduino-Hostname:8000, where My-Arduino-Hostname is the device name of your Uno Q.
+
+For those who actually intend to use this code: I recommend making this app the default app so it automatically starts the program when powered. Note that it will try to reach the last connected network (to change that one simply needs to connect it to a PC again).
 
 ## License
 This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or any later version.
