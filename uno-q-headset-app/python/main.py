@@ -49,7 +49,16 @@ async def lifespan(app: FastAPI):
 
 # 2. Initialize the app with the lifespan
 app = FastAPI(lifespan=lifespan)
-# 3. Mount static files
+# 3. Mount static files. Force browsers to revalidate on every load so a
+# redeployed app.js/style.css is picked up instead of a stale cached copy.
+@app.middleware("http")
+async def no_cache_pages_and_static(request, call_next):
+    response = await call_next(request)
+    path = request.url.path
+    if path == "/" or path.startswith("/static/"):
+        response.headers["Cache-Control"] = "no-cache"
+    return response
+
 app.mount("/static", StaticFiles(directory=BASE_DIR / "static"), name="static")
 
 class LedCommand(BaseModel):
