@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "The Headset - Uno Q Shield")
-		(date "mar. 31 mars 2015")
+		(date "2026-08-16")
 		(rev "01")
 	)
 	(lib_symbols
@@ -2925,19 +2925,13 @@
 		(uuid "c364973a-9a67-4667-8185-a3a5c6c6cbdf")
 	)
 	(junction
-		(at 212.725 49.53)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "09a14052-a799-4bbd-a337-047350f8239f")
-	)
-	(junction
-		(at 271.145 52.07)
+		(at 255.905 55.245)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "195b32c4-a099-4027-8c89-a37c97ea91cd")
 	)
 	(junction
-		(at 271.145 76.2)
+		(at 255.905 79.375)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "37eb474d-9f9c-48e9-abc7-f1aaf3943475")
@@ -2949,28 +2943,28 @@
 		(uuid "3dcc657b-55a1-48e0-9667-e01e7b6b08b5")
 	)
 	(junction
-		(at 201.93 49.53)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "40244cdb-68e0-4aeb-8843-877d7650b7e3")
-	)
-	(junction
-		(at 212.725 29.21)
+		(at 197.485 32.385)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6e5fd4c4-e0f7-4f6a-9176-30f79dc4a7af")
 	)
 	(junction
-		(at 202.565 29.21)
+		(at 187.325 32.385)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "9f2542c9-f4ac-4670-9c7c-060f5157a529")
+		(uuid "bcf1d645-3319-45e3-9e33-2c45b071c3ae")
 	)
 	(junction
-		(at 270.51 26.67)
+		(at 255.27 29.845)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e01c1c79-c764-45ff-818b-5f4f22d72653")
+	)
+	(junction
+		(at 197.485 34.925)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e39ea456-51d9-40fb-b27c-238c41af4cb6")
 	)
 	(no_connect
 		(at 34.29 34.29)
@@ -3046,7 +3040,7 @@
 	)
 	(wire
 		(pts
-			(xy 209.55 49.53) (xy 212.725 49.53)
+			(xy 194.945 34.925) (xy 197.485 34.925)
 		)
 		(stroke
 			(width 0)
@@ -3073,16 +3067,6 @@
 			(type default)
 		)
 		(uuid "12d343f1-eb17-4fe8-813c-367705984ede")
-	)
-	(wire
-		(pts
-			(xy 212.725 49.53) (xy 215.265 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "14febecf-fba3-4736-987b-6c7284ad1383")
 	)
 	(wire
 		(pts
@@ -3116,7 +3100,7 @@
 	)
 	(wire
 		(pts
-			(xy 212.725 46.355) (xy 212.725 49.53)
+			(xy 197.485 41.91) (xy 197.485 34.925)
 		)
 		(stroke
 			(width 0)
@@ -3136,7 +3120,7 @@
 	)
 	(wire
 		(pts
-			(xy 202.565 29.21) (xy 202.565 31.75)
+			(xy 187.325 32.385) (xy 187.325 34.925)
 		)
 		(stroke
 			(width 0)
@@ -3146,7 +3130,7 @@
 	)
 	(wire
 		(pts
-			(xy 215.265 81.915) (xy 216.535 81.915)
+			(xy 200.025 85.09) (xy 201.295 85.09)
 		)
 		(stroke
 			(width 0)
@@ -3166,7 +3150,7 @@
 	)
 	(wire
 		(pts
-			(xy 212.725 29.21) (xy 215.265 29.21)
+			(xy 197.485 32.385) (xy 200.025 32.385)
 		)
 		(stroke
 			(width 0)
@@ -3186,7 +3170,7 @@
 	)
 	(wire
 		(pts
-			(xy 210.185 29.21) (xy 212.725 29.21)
+			(xy 194.945 32.385) (xy 197.485 32.385)
 		)
 		(stroke
 			(width 0)
@@ -3206,7 +3190,7 @@
 	)
 	(wire
 		(pts
-			(xy 270.51 36.195) (xy 270.51 34.29)
+			(xy 255.27 39.37) (xy 255.27 37.465)
 		)
 		(stroke
 			(width 0)
@@ -3236,7 +3220,7 @@
 	)
 	(wire
 		(pts
-			(xy 266.065 76.2) (xy 271.145 76.2)
+			(xy 250.825 79.375) (xy 255.905 79.375)
 		)
 		(stroke
 			(width 0)
@@ -3316,16 +3300,6 @@
 	)
 	(wire
 		(pts
-			(xy 215.265 31.75) (xy 202.565 31.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4d11d9aa-aaaa-43d8-8eb9-699a9b0ed1c1")
-	)
-	(wire
-		(pts
 			(xy 62.23 62.23) (xy 74.93 62.23)
 		)
 		(stroke
@@ -3366,7 +3340,7 @@
 	)
 	(wire
 		(pts
-			(xy 265.43 52.07) (xy 271.145 52.07)
+			(xy 250.19 55.245) (xy 255.905 55.245)
 		)
 		(stroke
 			(width 0)
@@ -3396,7 +3370,7 @@
 	)
 	(wire
 		(pts
-			(xy 211.455 84.455) (xy 216.535 84.455)
+			(xy 196.215 87.63) (xy 201.295 87.63)
 		)
 		(stroke
 			(width 0)
@@ -3433,16 +3407,6 @@
 			(type solid)
 		)
 		(uuid "6bb3ea5f-9e60-4add-9d97-244be2cf61d2")
-	)
-	(wire
-		(pts
-			(xy 215.265 52.07) (xy 201.93 52.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6ce0c9be-22e1-453a-b7af-613927ca4750")
 	)
 	(wire
 		(pts
@@ -3506,7 +3470,7 @@
 	)
 	(wire
 		(pts
-			(xy 215.265 86.36) (xy 215.265 81.915)
+			(xy 200.025 89.535) (xy 200.025 85.09)
 		)
 		(stroke
 			(width 0)
@@ -3536,7 +3500,7 @@
 	)
 	(wire
 		(pts
-			(xy 273.685 52.07) (xy 271.145 52.07)
+			(xy 258.445 55.245) (xy 255.905 55.245)
 		)
 		(stroke
 			(width 0)
@@ -3556,7 +3520,7 @@
 	)
 	(wire
 		(pts
-			(xy 265.43 26.67) (xy 270.51 26.67)
+			(xy 250.19 29.845) (xy 255.27 29.845)
 		)
 		(stroke
 			(width 0)
@@ -3596,7 +3560,7 @@
 	)
 	(wire
 		(pts
-			(xy 272.415 26.67) (xy 270.51 26.67)
+			(xy 257.175 29.845) (xy 255.27 29.845)
 		)
 		(stroke
 			(width 0)
@@ -3606,7 +3570,17 @@
 	)
 	(wire
 		(pts
-			(xy 212.725 24.765) (xy 212.725 29.21)
+			(xy 197.485 34.925) (xy 200.025 34.925)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a1d57c90-3700-4187-b294-d40087036221")
+	)
+	(wire
+		(pts
+			(xy 197.485 27.94) (xy 197.485 32.385)
 		)
 		(stroke
 			(width 0)
@@ -3616,7 +3590,7 @@
 	)
 	(wire
 		(pts
-			(xy 272.415 76.2) (xy 271.145 76.2)
+			(xy 257.175 79.375) (xy 255.905 79.375)
 		)
 		(stroke
 			(width 0)
@@ -3636,7 +3610,7 @@
 	)
 	(wire
 		(pts
-			(xy 271.145 60.325) (xy 271.145 59.69)
+			(xy 255.905 63.5) (xy 255.905 62.865)
 		)
 		(stroke
 			(width 0)
@@ -3653,16 +3627,6 @@
 			(type solid)
 		)
 		(uuid "bcbc7302-8a54-4b9b-98b9-f277f1b20941")
-	)
-	(wire
-		(pts
-			(xy 201.93 52.07) (xy 201.93 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bef08148-826d-4784-a170-346f58a80564")
 	)
 	(wire
 		(pts
@@ -3965,7 +3929,7 @@
 		(uuid "335f383c-e04b-4b3c-b860-eaa09aa0f63d")
 	)
 	(label "ONEWIRE_DATA_2"
-		(at 212.725 46.355 0)
+		(at 197.485 41.91 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4205,7 +4169,7 @@
 		(uuid "ae2c9582-b445-44bd-b371-7fc74f6cf852")
 	)
 	(label "BUTTON_3"
-		(at 272.415 76.2 0)
+		(at 257.175 79.375 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4265,7 +4229,7 @@
 		(uuid "ccb58899-a82d-403c-b30b-ee351d622e9c")
 	)
 	(label "BUTTON_1"
-		(at 272.415 26.67 0)
+		(at 257.175 29.845 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4305,7 +4269,7 @@
 		(uuid "dd972ee7-652d-477d-a9be-991dcd47d981")
 	)
 	(label "BUTTON_2"
-		(at 273.685 52.07 0)
+		(at 258.445 55.245 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4355,7 +4319,7 @@
 		(uuid "ea5aa60b-a25e-41a1-9e06-c7b6f957567f")
 	)
 	(label "ONEWIRE_DATA_1"
-		(at 212.725 24.765 0)
+		(at 197.485 27.94 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5009,7 +4973,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 215.265 54.61 0)
+		(at 200.025 55.245 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5020,7 +4984,7 @@
 		(fields_autoplaced yes)
 		(uuid "10d5dbf7-9fb6-4aa5-8429-2128f4712c4d")
 		(property "Reference" "#PWR08"
-			(at 215.265 60.96 0)
+			(at 200.025 61.595 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5031,7 +4995,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 215.265 59.69 0)
+			(at 200.025 60.325 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5041,7 +5005,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 215.265 54.61 0)
+			(at 200.025 55.245 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5052,7 +5016,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 215.265 54.61 0)
+			(at 200.025 55.245 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5063,7 +5027,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 215.265 54.61 0)
+			(at 200.025 55.245 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5203,7 +5167,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 271.145 80.01 0)
+		(at 255.905 83.185 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5214,7 +5178,7 @@
 		(fields_autoplaced yes)
 		(uuid "1333d6ff-0e40-4db3-a71e-5277c93553ea")
 		(property "Reference" "R5"
-			(at 273.05 78.7399 0)
+			(at 257.81 81.9149 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5225,7 +5189,7 @@
 			)
 		)
 		(property "Value" "R"
-			(at 273.05 81.2799 0)
+			(at 257.81 84.4549 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5236,7 +5200,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 269.367 80.01 90)
+			(at 254.127 83.185 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5247,7 +5211,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 271.145 80.01 0)
+			(at 255.905 83.185 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5258,7 +5222,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 271.145 80.01 0)
+			(at 255.905 83.185 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5362,91 +5326,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Screw_Terminal_01x03")
-		(at 220.345 31.75 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "15a66700-d295-4c87-b09a-4d08d7d425a7")
-		(property "Reference" "J7"
-			(at 223.52 30.4799 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Screw_Terminal_01x03"
-			(at 223.52 33.0199 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal"
-			(at 220.345 31.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 220.345 31.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic screw terminal, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 220.345 31.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "4ea3c992-254e-4aba-ad14-b444426c6961")
-		)
-		(pin "1"
-			(uuid "26acb3ce-c28e-4fbe-b0e7-9d922d724b31")
-		)
-		(pin "3"
-			(uuid "5c126ca7-0b37-4811-8b8e-5909f5131191")
-		)
-		(instances
-			(project "uno_q_headset_shield"
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "J7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 151.13 55.88 0)
 		(unit 1)
@@ -5526,7 +5405,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 215.265 86.36 0)
+		(at 200.025 89.535 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5537,7 +5416,7 @@
 		(fields_autoplaced yes)
 		(uuid "1f67e6df-5553-4528-98ec-d4b2d93dab83")
 		(property "Reference" "#PWR020"
-			(at 215.265 92.71 0)
+			(at 200.025 95.885 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5548,7 +5427,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 215.265 90.805 0)
+			(at 200.025 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5558,7 +5437,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 215.265 86.36 0)
+			(at 200.025 89.535 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5569,7 +5448,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 215.265 86.36 0)
+			(at 200.025 89.535 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5580,7 +5459,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 215.265 86.36 0)
+			(at 200.025 89.535 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5681,7 +5560,7 @@
 	)
 	(symbol
 		(lib_id "power:+8V")
-		(at 216.535 79.375 0)
+		(at 201.295 82.55 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5692,7 +5571,7 @@
 		(fields_autoplaced yes)
 		(uuid "2a152501-e74d-4fcb-923d-54aaf1c61a78")
 		(property "Reference" "#PWR016"
-			(at 216.535 83.185 0)
+			(at 201.295 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5703,7 +5582,7 @@
 			)
 		)
 		(property "Value" "VBAT_1"
-			(at 216.535 74.93 0)
+			(at 201.295 78.105 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5713,7 +5592,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 216.535 79.375 0)
+			(at 201.295 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5724,7 +5603,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 216.535 79.375 0)
+			(at 201.295 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5735,7 +5614,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+8V\""
-			(at 216.535 79.375 0)
+			(at 201.295 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5752,84 +5631,6 @@
 			(project "uno_q_headset_shield"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#PWR016")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 215.265 34.29 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "2e487b27-634a-4f3f-a875-08bf70ce3b7c")
-		(property "Reference" "#PWR07"
-			(at 215.265 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 215.265 39.37 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 215.265 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 215.265 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 215.265 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7b1a5f15-0423-48c1-9f5a-1416342d3644")
-		)
-		(instances
-			(project "uno_q_headset_shield"
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "#PWR07")
 					(unit 1)
 				)
 			)
@@ -5919,7 +5720,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 206.375 29.21 90)
+		(at 191.135 32.385 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5930,7 +5731,7 @@
 		(fields_autoplaced yes)
 		(uuid "3fd1d2c0-7b32-42de-a25a-ec66245757b5")
 		(property "Reference" "R1"
-			(at 206.375 22.86 90)
+			(at 191.135 26.035 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5940,7 +5741,7 @@
 			)
 		)
 		(property "Value" "R"
-			(at 206.375 25.4 90)
+			(at 191.135 28.575 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5950,7 +5751,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 206.375 30.988 90)
+			(at 191.135 34.163 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5961,7 +5762,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 206.375 29.21 0)
+			(at 191.135 32.385 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5972,7 +5773,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 206.375 29.21 0)
+			(at 191.135 32.385 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5998,8 +5799,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
-		(at 260.35 52.07 0)
+		(lib_id "Device:R")
+		(at 191.135 34.925 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6007,9 +5808,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "464ef019-6440-4de1-b69f-4e8536a886fc")
-		(property "Reference" "SW2"
-			(at 260.35 43.815 0)
+		(uuid "45297990-b476-4006-96bf-9c465d98e0e5")
+		(property "Reference" "R2"
+			(at 191.135 36.83 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6018,8 +5819,8 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
-			(at 260.35 46.99 0)
+		(property "Value" "R"
+			(at 191.135 38.735 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6028,8 +5829,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_NO_CK_KSC6xxJ"
-			(at 260.35 46.99 0)
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+			(at 191.135 36.703 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6040,7 +5841,86 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 260.35 46.99 0)
+			(at 191.135 34.925 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 191.135 34.925 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0bf17ea1-88a1-41a5-8be1-401ba296303a")
+		)
+		(pin "2"
+			(uuid "3958fcb4-358f-4d1c-91c8-0dc8c13c17c5")
+		)
+		(instances
+			(project "uno_q_headset_shield"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 245.11 55.245 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "464ef019-6440-4de1-b69f-4e8536a886fc")
+		(property "Reference" "SW2"
+			(at 245.11 46.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 245.11 50.165 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_NO_CK_KSC6xxJ"
+			(at 245.11 50.165 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 245.11 50.165 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6051,7 +5931,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 260.35 52.07 0)
+			(at 245.11 55.245 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6078,7 +5958,7 @@
 	)
 	(symbol
 		(lib_id "power:+8V")
-		(at 211.455 84.455 0)
+		(at 196.215 87.63 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6089,7 +5969,7 @@
 		(fields_autoplaced yes)
 		(uuid "54415ec4-ff9e-4f4c-9c1b-13a4dd9e0b49")
 		(property "Reference" "#PWR019"
-			(at 211.455 88.265 0)
+			(at 196.215 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6100,7 +5980,7 @@
 			)
 		)
 		(property "Value" "VBAT_2"
-			(at 211.455 80.01 0)
+			(at 196.215 83.185 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6110,7 +5990,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 211.455 84.455 0)
+			(at 196.215 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6121,7 +6001,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 211.455 84.455 0)
+			(at 196.215 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6132,7 +6012,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+8V\""
-			(at 211.455 84.455 0)
+			(at 196.215 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6233,6 +6113,88 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:Screw_Terminal_01x02")
+		(at 205.105 32.385 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5db08537-4ad6-40d4-b384-0253faffe375")
+		(property "Reference" "J7"
+			(at 207.645 32.3849 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Screw_Terminal_01x02"
+			(at 207.645 34.9249 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
+			(at 205.105 32.385 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 205.105 32.385 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 205.105 32.385 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "95adde27-c3b1-4d7a-acc2-b31343559f6b")
+		)
+		(pin "2"
+			(uuid "654f79ae-36c0-4fa0-b49c-a38b620c418d")
+		)
+		(instances
+			(project "uno_q_headset_shield"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "J7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 115.57 55.88 0)
 		(unit 1)
@@ -6312,7 +6274,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 270.51 36.195 0)
+		(at 255.27 39.37 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6323,7 +6285,7 @@
 		(fields_autoplaced yes)
 		(uuid "639b9c15-7f5e-4d5c-8a89-1e15ad06b289")
 		(property "Reference" "#PWR010"
-			(at 270.51 42.545 0)
+			(at 255.27 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6334,7 +6296,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 270.51 40.64 0)
+			(at 255.27 43.815 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6344,7 +6306,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 270.51 36.195 0)
+			(at 255.27 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6355,7 +6317,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 270.51 36.195 0)
+			(at 255.27 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6366,7 +6328,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 270.51 36.195 0)
+			(at 255.27 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6390,7 +6352,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 255.905 76.2 0)
+		(at 240.665 79.375 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6400,7 +6362,7 @@
 		(dnp no)
 		(uuid "6a6f8f80-0521-471b-9b08-a9395b7a7b63")
 		(property "Reference" "#PWR014"
-			(at 255.905 80.01 0)
+			(at 240.665 83.185 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6410,8 +6372,8 @@
 				)
 			)
 		)
-		(property "Value" "+3V3"
-			(at 252.095 73.025 0)
+		(property "Value" "+3V3_UNO"
+			(at 236.855 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6421,7 +6383,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 255.905 76.2 0)
+			(at 240.665 79.375 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6432,7 +6394,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 255.905 76.2 0)
+			(at 240.665 79.375 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6443,7 +6405,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 255.905 76.2 0)
+			(at 240.665 79.375 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6622,7 +6584,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 260.35 26.67 0)
+		(at 245.11 29.845 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6633,7 +6595,7 @@
 		(fields_autoplaced yes)
 		(uuid "756fa489-7e5d-4108-968c-d0566171f30c")
 		(property "Reference" "SW1"
-			(at 260.35 19.05 0)
+			(at 245.11 22.225 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6643,7 +6605,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 260.35 21.59 0)
+			(at 245.11 24.765 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6653,7 +6615,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_NO_CK_KSC6xxJ"
-			(at 260.35 21.59 0)
+			(at 245.11 24.765 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6664,7 +6626,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 260.35 21.59 0)
+			(at 245.11 24.765 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6675,7 +6637,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 260.35 26.67 0)
+			(at 245.11 29.845 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6702,7 +6664,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Screw_Terminal_01x03")
-		(at 221.615 81.915 0)
+		(at 206.375 85.09 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6713,7 +6675,7 @@
 		(fields_autoplaced yes)
 		(uuid "7746c852-3658-4b16-8b3e-c64444eebb6d")
 		(property "Reference" "J9"
-			(at 224.79 80.6449 0)
+			(at 209.55 83.8199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6724,7 +6686,7 @@
 			)
 		)
 		(property "Value" "Screw_Terminal_01x03"
-			(at 224.79 83.1849 0)
+			(at 209.55 86.3599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6735,7 +6697,7 @@
 			)
 		)
 		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal"
-			(at 221.615 81.915 0)
+			(at 206.375 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6746,7 +6708,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 221.615 81.915 0)
+			(at 206.375 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6757,7 +6719,7 @@
 			)
 		)
 		(property "Description" "Generic screw terminal, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 221.615 81.915 0)
+			(at 206.375 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6946,7 +6908,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 255.27 52.07 0)
+		(at 240.03 55.245 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6956,7 +6918,7 @@
 		(dnp no)
 		(uuid "923651d6-4964-47e9-b23d-284878e683df")
 		(property "Reference" "#PWR013"
-			(at 255.27 55.88 0)
+			(at 240.03 59.055 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6966,8 +6928,8 @@
 				)
 			)
 		)
-		(property "Value" "+3V3"
-			(at 251.46 48.26 0)
+		(property "Value" "+3V3_UNO"
+			(at 236.22 51.435 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6977,7 +6939,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 255.27 52.07 0)
+			(at 240.03 55.245 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6988,7 +6950,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 255.27 52.07 0)
+			(at 240.03 55.245 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6999,7 +6961,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 255.27 52.07 0)
+			(at 240.03 55.245 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7023,7 +6985,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 260.985 76.2 0)
+		(at 245.745 79.375 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7034,7 +6996,7 @@
 		(fields_autoplaced yes)
 		(uuid "97c9d7c4-6bbb-430f-92fc-975118316a2c")
 		(property "Reference" "SW3"
-			(at 260.985 68.58 0)
+			(at 245.745 71.755 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7044,7 +7006,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 260.985 71.12 0)
+			(at 245.745 74.295 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7054,7 +7016,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_NO_CK_KSC6xxJ"
-			(at 260.985 71.12 0)
+			(at 245.745 74.295 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7065,7 +7027,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 260.985 71.12 0)
+			(at 245.745 74.295 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7076,7 +7038,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 260.985 76.2 0)
+			(at 245.745 79.375 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7180,8 +7142,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
-		(at 255.27 26.67 0)
+		(lib_id "Connector:Screw_Terminal_01x02")
+		(at 205.105 52.705 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7189,30 +7151,32 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "a9eac2a7-69d2-45dd-9686-136c0ec7923d")
-		(property "Reference" "#PWR012"
-			(at 255.27 30.48 0)
-			(hide yes)
+		(fields_autoplaced yes)
+		(uuid "a84caeb2-d4fe-40a5-b3b3-4ec2894c5572")
+		(property "Reference" "J8"
+			(at 207.645 52.7049 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "+3V3"
-			(at 251.46 22.86 0)
+		(property "Value" "Screw_Terminal_01x02"
+			(at 207.645 55.2449 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 255.27 26.67 0)
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
+			(at 205.105 52.705 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7223,7 +7187,87 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 255.27 26.67 0)
+			(at 205.105 52.705 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 205.105 52.705 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "95adde27-c3b1-4d7a-acc2-b31343559f6c")
+		)
+		(pin "2"
+			(uuid "654f79ae-36c0-4fa0-b49c-a38b620c418e")
+		)
+		(instances
+			(project "uno_q_headset_shield"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "J8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 240.03 29.845 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a9eac2a7-69d2-45dd-9686-136c0ec7923d")
+		(property "Reference" "#PWR012"
+			(at 240.03 33.655 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3_UNO"
+			(at 236.22 26.035 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 240.03 29.845 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 240.03 29.845 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7234,7 +7278,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 255.27 26.67 0)
+			(at 240.03 29.845 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7258,7 +7302,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 271.145 55.88 0)
+		(at 255.905 59.055 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7269,7 +7313,7 @@
 		(fields_autoplaced yes)
 		(uuid "ae73ed2c-3f2f-40d7-a6ef-42c8100bed77")
 		(property "Reference" "R4"
-			(at 273.05 54.6099 0)
+			(at 257.81 57.7849 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7280,7 +7324,7 @@
 			)
 		)
 		(property "Value" "R"
-			(at 273.05 57.1499 0)
+			(at 257.81 60.3249 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7291,7 +7335,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 269.367 55.88 90)
+			(at 254.127 59.055 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7302,7 +7346,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 271.145 55.88 0)
+			(at 255.905 59.055 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7313,7 +7357,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 271.145 55.88 0)
+			(at 255.905 59.055 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7418,7 +7462,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 202.565 29.21 0)
+		(at 187.325 32.385 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7428,7 +7472,7 @@
 		(dnp no)
 		(uuid "b882fd3f-edeb-4fb9-9bb8-3b052d2e0bb5")
 		(property "Reference" "#PWR02"
-			(at 202.565 33.02 0)
+			(at 187.325 36.195 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7439,7 +7483,7 @@
 			)
 		)
 		(property "Value" "+3V3_UNO"
-			(at 197.485 26.035 0)
+			(at 182.245 29.21 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7449,7 +7493,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 202.565 29.21 0)
+			(at 187.325 32.385 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7460,7 +7504,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 202.565 29.21 0)
+			(at 187.325 32.385 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7471,7 +7515,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 202.565 29.21 0)
+			(at 187.325 32.385 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7611,7 +7655,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 271.145 83.82 0)
+		(at 255.905 86.995 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7622,7 +7666,7 @@
 		(fields_autoplaced yes)
 		(uuid "bfda4944-8357-4b81-81a7-aee7cf2fda69")
 		(property "Reference" "#PWR011"
-			(at 271.145 90.17 0)
+			(at 255.905 93.345 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7633,7 +7677,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 271.145 88.9 0)
+			(at 255.905 92.075 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7643,7 +7687,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 271.145 83.82 0)
+			(at 255.905 86.995 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7654,7 +7698,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 271.145 83.82 0)
+			(at 255.905 86.995 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7665,7 +7709,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 271.145 83.82 0)
+			(at 255.905 86.995 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7688,93 +7732,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Screw_Terminal_01x03")
-		(at 220.345 52.07 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c2d4b9ca-b67b-4238-bae3-863ff2cf9faf")
-		(property "Reference" "J8"
-			(at 223.52 50.7999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Screw_Terminal_01x03"
-			(at 223.52 53.3399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal"
-			(at 220.345 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 220.345 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic screw terminal, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 220.345 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "63592f58-7096-43cd-86ec-5ec654b662d4")
-		)
-		(pin "2"
-			(uuid "0d99c0b1-ae4d-4fef-baaa-153e6e9dba64")
-		)
-		(pin "1"
-			(uuid "9f0f6759-31fd-4258-90c2-9fa7e1101a19")
-		)
-		(instances
-			(project "uno_q_headset_shield"
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "J8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
-		(at 271.145 60.325 0)
+		(at 255.905 63.5 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7785,7 +7744,7 @@
 		(fields_autoplaced yes)
 		(uuid "c99336e9-3b0f-4ff5-bc31-7c6cf881890e")
 		(property "Reference" "#PWR09"
-			(at 271.145 66.675 0)
+			(at 255.905 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7796,7 +7755,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 271.145 64.77 0)
+			(at 255.905 67.945 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7806,7 +7765,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 271.145 60.325 0)
+			(at 255.905 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7817,7 +7776,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 271.145 60.325 0)
+			(at 255.905 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7828,7 +7787,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 271.145 60.325 0)
+			(at 255.905 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7851,88 +7810,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 205.74 49.53 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d9d64dfc-50c7-420a-ac7e-34e758ddb06d")
-		(property "Reference" "R2"
-			(at 205.74 43.815 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "R"
-			(at 205.74 46.355 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 205.74 51.308 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 205.74 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 205.74 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "78aa9369-9941-42b3-b744-5fce486799dd")
-		)
-		(pin "2"
-			(uuid "7fbdcc2c-779a-4ddd-a3fa-a0d5c7b7a61f")
-		)
-		(instances
-			(project "uno_q_headset_shield"
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "R2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+3V3")
-		(at 201.93 49.53 0)
+		(at 200.025 52.705 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7942,7 +7821,7 @@
 		(dnp no)
 		(uuid "ddd76a8a-6c20-4201-94f3-a5a7fd36a0b8")
 		(property "Reference" "#PWR06"
-			(at 201.93 53.34 0)
+			(at 200.025 56.515 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7953,7 +7832,7 @@
 			)
 		)
 		(property "Value" "+3V3_UNO"
-			(at 195.58 45.085 0)
+			(at 193.675 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7963,7 +7842,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 201.93 49.53 0)
+			(at 200.025 52.705 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7974,7 +7853,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 201.93 49.53 0)
+			(at 200.025 52.705 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7985,7 +7864,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 201.93 49.53 0)
+			(at 200.025 52.705 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8191,7 +8070,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 270.51 30.48 0)
+		(at 255.27 33.655 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8202,7 +8081,7 @@
 		(fields_autoplaced yes)
 		(uuid "f5fe7348-1fef-4327-baa9-dc5486fec06d")
 		(property "Reference" "R3"
-			(at 273.05 29.2099 0)
+			(at 257.81 32.3849 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8213,7 +8092,7 @@
 			)
 		)
 		(property "Value" "R"
-			(at 273.05 31.7499 0)
+			(at 257.81 34.9249 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8224,7 +8103,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 268.732 30.48 90)
+			(at 253.492 33.655 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8235,7 +8114,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 270.51 30.48 0)
+			(at 255.27 33.655 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8246,7 +8125,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 270.51 30.48 0)
+			(at 255.27 33.655 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
