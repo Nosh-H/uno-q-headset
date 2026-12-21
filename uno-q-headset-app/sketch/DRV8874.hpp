@@ -186,7 +186,7 @@ private:
     // The millis() time of the start of the period.
     // Share for all DRV8874 motors, but use the latest one's period start time in begin()
     unsigned long cycleStartTime;
-    static double PERIOD = 650; // ms
+    const static int PERIOD = 650; // ms
 
     // Vref sets the current threshold at which the DRV8874 begins regulating the current
     double Vref = 3.3;
