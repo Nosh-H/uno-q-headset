@@ -291,7 +291,16 @@
     "equivalence_files": []
   },
   "erc": {
-    "erc_exclusions": [],
+    "erc_exclusions": [
+      [
+        "footprint_link_issues|1752600|1371600|0fb580f4-7692-4f4a-b9da-00dcef651536|00000000-0000-0000-0000-000000000000|||",
+        "Fuse not on PCB"
+      ],
+      [
+        "footprint_link_issues|2006600|1358900|884effcd-57fb-4429-bf6f-e582ee361770|00000000-0000-0000-0000-000000000000|||",
+        "Fuse not on PCB"
+      ]
+    ],
     "meta": {
       "version": 0
     },
@@ -478,7 +487,7 @@
       "endpoint_off_grid": "warning",
       "extra_units": "error",
       "field_name_whitespace": "warning",
-      "footprint_filter": "ignore",
+      "footprint_filter": "warning",
       "footprint_link_issues": "warning",
       "four_way_junction": "ignore",
       "global_label_dangling": "warning",
@@ -506,7 +515,7 @@
       "similar_labels": "warning",
       "similar_power": "warning",
       "simulation_model_issue": "error",
-      "single_global_label": "ignore",
+      "single_global_label": "warning",
       "stacked_pin_name": "warning",
       "unannotated": "error",
       "unconnected_wire_endpoint": "warning",
@@ -706,7 +715,7 @@
         "uuid": "e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
       }
     ],
-    "used_designators": "R2,J7-8,J10,C1-2,#PWR7,#PWR29-31,BT1-3,D1-2,F1-3",
+    "used_designators": "#FLG1-4,R2,R6-10,J7-8,J10,C1-4,#PWR7,#PWR15,#PWR29-33,BT1-3,D1-2,F1-3,JP3-5,SW4",
     "variants": []
   },
   "sheets": [
