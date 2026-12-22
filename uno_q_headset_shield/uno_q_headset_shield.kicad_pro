@@ -706,7 +706,7 @@
         "uuid": "e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
       }
     ],
-    "used_designators": "R2,J7-8,J10",
+    "used_designators": "R2,J7-8,J10,C1-2,#PWR7,#PWR29-31,BT1-3,D1-2,F1-3",
     "variants": []
   },
   "sheets": [
